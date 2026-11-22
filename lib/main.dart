@@ -33,12 +33,26 @@ class ProfilePage extends StatelessWidget {
         title: const Text('Mon profil'),
         centerTitle: true,
       ),
-      body: const Center(
-        child: ProfileCard(
-          name: 'Djibril Piankeu',
-          profession: 'Développeur Flutter',
-          description: 'Passionné par le développement mobile et les nouvelles technologies.',
+  body: Row(
+    children: [
+      Expanded(
+        child: Container(
+          width: 300,
+          height: 100,
+          color: Colors.blue,
+          child: const Text(
+            'Voici un texte très long qui va provoquer un débordement de la ligne.',
+          ),
         ),
+      ),
+      Expanded(
+        child: Container(
+          width: 300,
+          height: 100,
+          color: Colors.orange,
+            ),
+          )
+        ],
       ),
     );
   }
